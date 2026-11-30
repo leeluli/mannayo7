@@ -1,0 +1,6 @@
+{
+  "name": "만나요 — 30초 모임 일정 & 메뉴 조율",
+  "description": "앱 설치와 회원가입 없이 링크 하나로 모임 시간과 메뉴 교집합을 30초 만에 조율하고 주변 맛집까지 추천받는 모임 조율 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
